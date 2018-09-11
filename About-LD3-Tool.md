@@ -1,4 +1,4 @@
-LD3 Tool is a web-based application that assists in designing and implementing a valid **Ingest_LDD** file for the development of a PDS local data dictionary.
+LD3 Tool is a web-based application that assists in designing and implementing a valid Ingest_LDD file for the development of a PDS local data dictionary.
 
 A local data dictionary is created by defining a new Ingest_LDD class as [described](https://pds.jpl.nasa.gov/datastandards/documents/im/v1/index_1A10.html#18.41%C2%A0%C2%A0class_pds_ingest_ldd) in the PDS core dictionary. 
 
