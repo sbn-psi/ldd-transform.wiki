@@ -1,6 +1,4 @@
-## To Create a New Ingest_LDD file:
-
-From the home page, click the "Create" button under "Make an Ingest_LDD.xml file from scratch."
+With LD3 Tool, a user can visualize and modify an existing Ingest_LDD file or create a new one from scratch. 
 
 ## To Modify an Existing Ingest_LDD file:
 
@@ -8,7 +6,9 @@ From the home page, click "Choose a file" and upload an existing Ingest_LDD XML 
 
 The file must be a valid Ingest_LDD file.
 
-<hr/>
+## To Create a New Ingest_LDD file:
+
+From the home page, click the "Create" button under "Make an Ingest_LDD.xml file from scratch."
 
 ### Using LD3 Tool
 
