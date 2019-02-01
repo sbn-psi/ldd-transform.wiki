@@ -2,4 +2,4 @@ A data dictionary defines the attributes and classes that may be used in PDS4 pr
 
 A local data dictionary is a dictionary that is discipline- or mission-specific.
 
-All PDS archives are based on the common dictionary (the **pds** namespace) and they may also include classes and attributes defined in one or more local data dictionaries. LD3 Tool is a web-based application designed to design and implement local data dictionaries.
+All PDS archives are based on the common dictionary (the **pds** namespace) and they may also include classes and attributes defined in one or more local data dictionaries. LD3 Tool is a web-based application for designing local data dictionaries.
